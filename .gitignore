@@ -1,0 +1,29 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+pubspec.lock
+
+# IDE related
+.idea/
+.vscode/
+*.iml
+
+# OS related
+.DS_Store
+*.class
+*.log
+*.swp
+*.lock
+*.tmp
+
+# Firebase generated files
+google-services.json
+GoogleService-Info.plist
+
+# Optional: add secrets or keys you don't want in repo
+*.key
